@@ -8,7 +8,7 @@ class Ci
     const HYPHEN = '\d{5,7}-\d';
     const NUMBERS = '\d{5,8}';
 
-    public static function validate(string $ci, string $format = null) : bool
+    public static function validate(string $ci, ?string $format = null) : bool
     {
         if (!$format) {
             $format = '(' . self::DOTS_HYPHEN . ')|(' . self::HYPHEN . ')|(' . self::NUMBERS . ')';
